@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Event Dashboard</title>
+
+<link rel="stylesheet" href="1.css"
+</head> 
+
+<body>
+
+<h2>Smart Event Dashboard</h2>
+
+<!-- Event Form -->
+<div class="box">
+    <form>
+  <h3>Add Event</h3>
+  <input id="title" placeholder="Event Title">
+  <input id="date" type="date"> 
+  <label for="">Conference </label><br>
+ <select id="Conference">
+  <option value=""> conference</option>
+  <option value="1">1</option>
+  <option value="2">2</option>  ><br /> <br>
+  <textarea id="desc" placeholder="Description"></textarea>
+  <br> <br>
+
+  <button onclick="addEvent()">Add Event</button>
+  </form>
+</div>
+
+<!-- Event List -->
+<div class="box">
+  <h3>My Events</h3>
+  <div id="events"></div>
+</div>
+
+<!-- DOM Demo -->
+<div class="box">
+  <p id="text">Original Text</p>
+  <button onclick="changeText()">Change Text</button>
+</div>
+
+
+</body>
+</html>
+<script src="1.js"></script>
